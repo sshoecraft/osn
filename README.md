@@ -48,4 +48,23 @@ Start with the [architecture overview](docs/overview.md). [Open questions](docs/
 
 ## License
 
-Apache License 2.0 with the Commons Clause; see [LICENSE](LICENSE). You may use, modify and redistribute OSN. You may not sell it, and that includes charging for hosting or support whose value derives substantially from it.
+Copyright (C) 2026 Steve Shoecraft
+
+OSN is source-available under the Apache License 2.0 with the Commons Clause; see [LICENSE](LICENSE). It is free for personal and commercial use. What you may not do is sell OSN itself.
+
+**You can, for free:**
+
+- use OSN for anything, including running a business on it;
+- modify it, and keep your changes private;
+- redistribute it free of charge, modified or not, under the license terms;
+- build and sell your own applications that run on it;
+- charge for consulting and support, under an [additional permission](ADDITIONAL-PERMISSIONS.md).
+
+**You need a commercial license to:**
+
+- sell OSN, under its own name or another;
+- sell a hosted service or a product whose value comes entirely or substantially from OSN.
+
+To ask about a commercial license, or whether your use needs one, open an issue on [GitHub](https://github.com/sshoecraft/osn/issues).
+
+This is a summary. The license and the additional permission are the terms that apply.

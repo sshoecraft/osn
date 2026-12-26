@@ -9,7 +9,7 @@ OSN — Operating System Next. An operating system designed and written entirely
 A capability microkernel in the seL4 lineage (about 10k lines, Rust proved with Verus, one instance per core), a memory-based single-level store (memory is the primary abstraction, the disk holds memory pages, durability comes from checkpoint epochs), and clustering built into the object protocol from core to rack. Priorities, in order: machine-checked evidence for every change; native clustering; memory-based persistence; objects as capabilities to typed interfaces. One shape throughout: small owners of state that interact only by message.
 
 - GitHub: https://github.com/sshoecraft/osn (public)
-- License: Apache 2.0 with the Commons Clause (`LICENSE`) — free to use, modify and redistribute; selling the software itself is not granted.
+- License: Apache 2.0 with the Commons Clause (`LICENSE`) — free to use, modify and redistribute; selling the software itself is not granted. Paid consulting and support are allowed by `ADDITIONAL-PERMISSIONS.md`.
 
 ## Architectural invariants
 
